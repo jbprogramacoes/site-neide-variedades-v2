@@ -1,89 +1,408 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Welcome to Firebase Hosting</title>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neide Variedades - Catálogo</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-    <!-- update the version number as needed -->
-    <script defer src="/__/firebase/13.4.0/firebase-app-compat.js"></script>
-    <!-- include only the Firebase features as you need -->
-    <script defer src="/__/firebase/13.4.0/firebase-auth-compat.js"></script>
-    <script defer src="/__/firebase/13.4.0/firebase-database-compat.js"></script>
-    <script defer src="/__/firebase/13.4.0/firebase-firestore-compat.js"></script>
-    <script defer src="/__/firebase/13.4.0/firebase-functions-compat.js"></script>
-    <script defer src="/__/firebase/13.4.0/firebase-messaging-compat.js"></script>
-    <script defer src="/__/firebase/13.4.0/firebase-storage-compat.js"></script>
-    <script defer src="/__/firebase/13.4.0/firebase-analytics-compat.js"></script>
-    <script defer src="/__/firebase/13.4.0/firebase-remote-config-compat.js"></script>
-    <script defer src="/__/firebase/13.4.0/firebase-performance-compat.js"></script>
-    <!-- 
-      initialize the SDK after all desired features are loaded, set useEmulator to false
-      to avoid connecting the SDK to running emulators.
-    -->
-    <script defer src="/__/firebase/init.js?useEmulator=true"></script>
-
-    <style media="screen">
-      body { background: #ECEFF1; color: rgba(0,0,0,0.87); font-family: Roboto, Helvetica, Arial, sans-serif; margin: 0; padding: 0; }
-      #message { background: white; max-width: 360px; margin: 100px auto 16px; padding: 32px 24px; border-radius: 3px; }
-      #message h2 { color: #ffa100; font-weight: bold; font-size: 16px; margin: 0 0 8px; }
-      #message h1 { font-size: 22px; font-weight: 300; color: rgba(0,0,0,0.6); margin: 0 0 16px;}
-      #message p { line-height: 140%; margin: 16px 0 24px; font-size: 14px; }
-      #message a { display: block; text-align: center; background: #039be5; text-transform: uppercase; text-decoration: none; color: white; padding: 16px; border-radius: 4px; }
-      #message, #message a { box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24); }
-      #load { color: rgba(0,0,0,0.4); text-align: center; font-size: 13px; }
-      @media (max-width: 600px) {
-        body, #message { margin-top: 0; background: white; box-shadow: none; }
-        body { border-top: 16px solid #ffa100; }
-      }
-    </style>
-  </head>
-  <body>
-    <div id="message">
-      <h2>Welcome</h2>
-      <h1>Firebase Hosting Setup Complete</h1>
-      <p>You're seeing this because you've successfully setup Firebase Hosting. Now it's time to go build something extraordinary!</p>
-      <a target="_blank" href="https://firebase.google.com/docs/hosting/">Open Hosting Documentation</a>
+ <header class="cabecalho">
+    <div class="container-logo">
+        <!-- Confira se a extensão do seu arquivo é .png ou .jpg -->
+        <img src="imagens/logo.jpeg" alt="Logo Neide Variedades" class="logo-loja">
     </div>
-    <p id="load">Firebase SDK Loading&hellip;</p>
+    <p>Tudo o que você precisa com carinho e qualidade</p>
+    <div class="redes-sociais">
+        <a href="https://instagram.com" target="_blank">📸 Instagram</a>
+        <a href="https://facebook.com" target="_blank">📘 Facebook</a>
+    </div>
+</header>
+   
+
+    <nav class="menu-categorias">
+        <a href="#lingerie">Lingerie</a>
+        <a href="#pijamas-masculinos">Pijamas Masculinos</a>
+        <a href="#pijamas-femininos">Pijamas Femininos / Babydolls</a>
+        <a href="#pijamas-infantis">Pijamas Infantis</a>
+        <a href="#cuecas">Cuecas</a>
+        <a href="#bolsas">Bolsas</a>
+        <a href="#perfumes">Perfumes</a>
+    </nav>
+
+    <div class="caixa-pesquisa">
+        <input type="text" id="campoBusca" placeholder="🔍 O que você está procurando hoje? (ex: pijama, bolsa, perfume...)">
+    </div>
+
+    <main class="container">
+
+        <p id="mensagemNaoEncontrado" class="aviso-busca">Nenhum produto encontrado com esse nome. Tente outra palavra!</p>
+
+        <!-- SEÇÃO 1: LINGERIE -->
+        <section id="lingerie" class="secao-categoria">
+            <h2 class="titulo-secao">Lingerie</h2>
+            <div class="grade-produtos">
+                <div class="cartao-produto">
+                    <img src="imagens/lingerie-imperosa.vinho.jpeg" alt="Soutien de Lingerie">
+                    <div class="info-produto">
+                        <h3>Soutien Renda Delicada Imperosa</h3>
+                        <p class="descricao">Confortável e elegante, disponível nos tamanhos P, M, G e GG.</p>
+                        <span class="preco">R$ 48,99</span>
+                        <a href="https://wa.me/5588994900823" target="_blank" class="botao-whatsapp">Comprar no WhatsApp</a>
+                    </div>
+                </div>
+            
+                    <div class="cartao-produto">
+                    <img src="imagens/soutien-toque-de-ouro.jpeg" alt="Conjunto de Lingerie">
+                    <div class="info-produto">
+                        <h3>Soutien Toque de Ouro</h3>
+                        <p class="descricao">Confortável e elegante, disponível nos tamanhos P, M, G e GG.</p>
+                        <span class="preco">R$ 24,99</span>
+                        <a href="https://wa.me/5588994900823" target="_blank" class="botao-whatsapp">Comprar no WhatsApp</a>
+                    </div>
+                </div>
+                    
+                <div class="cartao-produto">
+                    <img src="imagens/calcinha-pala-alta.p.m.jpeg" alt="Calcinha Pala Alta">
+                    <div class="info-produto">
+                        <h3>Calcinha Pala Alta</h3>
+                        <p class="descricao">Confortável e elegante, disponível nos tamanhos P, M, G e GG.</p>
+                        <span class="preco">R$ 15,99</span>
+                        <a href="https://wa.me/5588994900823" target="_blank" class="botao-whatsapp">Comprar no WhatsApp</a>
+                    </div>
+                </div>
+                   
+                <div class="cartao-produto">
+                    <img src="imagens/lingerie-solteirinho.pto.jpeg" alt="Lingerie Solteirinho">
+                    <div class="info-produto">
+                        <h3>Lingerie Solteirinho</h3>
+                        <p class="descricao">Confortável e elegante, disponível nos tamanhos P, M, G e GG.</p>
+                        <span class="preco">R$ 48,99</span>
+                        <a href="https://wa.me/5588994900823" target="_blank" class="botao-whatsapp">Comprar no WhatsApp</a>
+                    </div>
+                </div>
+            
+                <div class="cartao-produto">
+                    <div class="etiqueta etiqueta-promocao">Promoção</div>
+                    <img src="imagens/calcinha-fina-cama.jpeg" alt="Calcinha Fina Cama">
+                    <div class="info-produto">
+                        <h3>Calcinha Fina Cama</h3>
+                        <p class="descricao">Toque macio e sem costura para o máximo conforto no dia a dia.</p>
+                        <span class="preco">R$ 11,99</span>
+                        <a href="https://wa.me/5588994900823" target="_blank" class="botao-whatsapp">Comprar no WhatsApp</a>
+                    </div>
+                </div>
+                <div class="cartao-produto">
+                    <div class="etiqueta etiqueta-promocao">Promoção</div>
+                    <img src="imagens/conjunto-helena-g.jpeg" alt="Conjunto Helena G">
+                    <div class="info-produto">
+                        <h3>Conjunto Helena G</h3>
+                        <p class="descricao">Toque macio e sem costura para o máximo conforto no dia a dia.</p>
+                        <span class="preco">R$ 11,99</span>
+                        <a href="https://wa.me/5588994900823" target="_blank" class="botao-whatsapp">Comprar no WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 2: PIJAMAS MASCULINOS -->
+        <section id="pijamas-masculinos" class="secao-categoria">
+            <h2 class="titulo-secao">Pijamas Masculinos</h2>
+            <div class="grade-produtos">
+                <div class="cartao-produto">
+                    <div class="etiqueta etiqueta-novidade">Novidade</div>
+                    <img src="imagens/pijama-masculino.jpeg" alt="Pijama Masculino">
+                    <div class="info-produto">
+                        <h3>Pijama Masculino Malha Fria</h3>
+                        <p class="descricao">Camiseta manga curta e short leve, ideal para noites frescas.</p>
+                        <span class="preco">R$ 48,99</span>
+                        <a href="https://wa.me" target="_blank" class="botao-whatsapp">Comprar no WhatsApp</a>
+                    </div>
+                </div>
+                <div class="cartao-produto">
+                    <div class="etiqueta etiqueta-novidade">Novidade</div>
+                    <img src="imagens/pijama-masculino.jpeg" alt="Pijama Masculino">
+                    <div class="info-produto">
+                        <h3>Pijama Masculino Malha Fria</h3>
+                        <p class="descricao">Camiseta manga curta e short leve, ideal para noites frescas.</p>
+                        <span class="preco">R$ 48,99</span>
+                        <a href="https://wa.me" target="_blank" class="botao-whatsapp">Comprar no WhatsApp</a>
+                    </div>
+                </div>
+                <div class="cartao-produto">
+                    <div class="etiqueta etiqueta-novidade">Novidade</div>
+                    <img src="imagens/pijama-masculino.jpeg" alt="Pijama Masculino">
+                    <div class="info-produto">
+                        <h3>Pijama Masculino Malha Fria</h3>
+                        <p class="descricao">Camiseta manga curta e short leve, ideal para noites frescas.</p>
+                        <span class="preco">R$ 48,99</span>
+                        <a href="https://wa.me" target="_blank" class="botao-whatsapp">Comprar no WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 3: PIJAMAS FEMININOS -->
+        <section id="pijamas-femininos" class="secao-categoria">
+            <h2 class="titulo-secao">Pijamas Femininos / Babydolls</h2>
+            <div class="grade-produtos">
+                <div class="cartao-produto">
+                    <img src="imagens/babydoll-claudia.g.gg.jpeg" alt="Babydoll Claudia">
+                    <div class="info-produto">
+                        <h3>Babydoll Claudia</h3>
+                        <p class="descricao">Tecido leve e fresquinho com estampas delicadas.</p>
+                        <span class="preco">R$ 48,99</span>
+                        <a href="https://wa.me/5588994900823" target="_blank" class="botao-whatsapp">Comprar no WhatsApp</a>
+                    </div>
+                </div>         
+            
+                <div class="cartao-produto">
+                                                         <img src="imagens/babydoll-manguinha.m.jpeg" alt="Babydoll Manguinha">
+                    <div class="info-produto">
+                        <h3>Babydoll Manguinha</h3>
+                        <p class="descricao">Tecido leve e fresquinho com estampas delicadas.</p>
+                        <span class="preco">R$ 48,99</span>
+                        <a href="https://wa.me/5588994900823" target="_blank" class="botao-whatsapp">Comprar no WhatsApp</a>
+                    </div>
+                </div>
+                <div class="cartao-produto">
+                                                         <img src="imagens/babydoll-renda.jpeg" alt="Babydoll Renda">
+                    <div class="info-produto">
+                        <h3>Babydoll Renda</h3>
+                        <p class="descricao">Tecido leve e fresquinho com estampas delicadas.</p>
+                        <span class="preco">R$ 48,99</span>
+                        <a href="https://wa.me/5588994900823" target="_blank" class="botao-whatsapp">Comprar no WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- SEÇÃO 4: PIJAMAS INFANTIS -->
+         <!--<div class="cartao-produto esgotado">
+    <span class="etiqueta etiqueta-esgotado">Esgotado</span>
+    <img src="img/pijama-feminino.jpg" alt="Short Doll Estampado">
+    <div class="info-produto">
+        <h3>Short Doll Estampado</h3>
+        <p class="descricao">Tecido leve e fresquinho com estampas delicadas.</p>
+        <span class="preco">R$ 45,00</span>
+        <a href="#" class="botao-whatsapp">Produto Esgotado</a>
+    </div>
+</div>-->
+        <section id="pijamas-infantis" class="secao-categoria">
+            <h2 class="titulo-secao">Pijamas Infantis</h2>
+            <div class="grade-produtos">
+                <div class="cartao-produto">
+                    <img src="./imagens/pijama-infantil-davi.8a.jpeg" alt="Pijama Infantil">
+                    <div class="info-produto">
+                        <h3>Conjunto Pijama Davi</h3>
+                        <p class="descricao">100% algodão antialérgico, tamanhos de 2 a 10 anos.</p>
+                        <span class="preco">R$ 48,99</span>
+                        <a href="https://wa.me/5588994900823" target="_blank" class="botao-whatsapp">Comprar no WhatsApp</a>
+                        
+                    </div>
+                </div>
+                <div class="cartao-produto">
+                    <img src="./imagens/pijama-infantil-davi.8a.jpeg" alt="Pijama Infantil">
+                    <div class="info-produto">
+                        <h3>Conjunto Pijama Davi</h3>
+                        <p class="descricao">100% algodão antialérgico, tamanhos de 2 a 10 anos.</p>
+                        <span class="preco">R$ 48,99</span>
+                        <a href="https://wa.me/5588994900823" target="_blank" class="botao-whatsapp">Comprar no WhatsApp</a>
+                        
+                    </div>
+                </div>
+                <div class="cartao-produto">
+                    <img src="./imagens/pijama-infantil-davi.8a.jpeg" alt="Pijama Infantil">
+                    <div class="info-produto">
+                        <h3>Conjunto Pijama Davi</h3>
+                        <p class="descricao">100% algodão antialérgico, tamanhos de 2 a 10 anos.</p>
+                        <span class="preco">R$ 48,99</span>
+                        <a href="https://wa.me/5588994900823" target="_blank" class="botao-whatsapp">Comprar no WhatsApp</a>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--SEÇÃO 4: CUECAS-->
+        <section id="cuecas" class="secao-categoria">
+            <h2 class="titulo-secao">Cuecas</h2>
+            <div class="grade-produtos">
+                <div class="cartao-produto">
+                    <img src="./imagens/cueca.masculina-activeman.jpeg" alt="Cueca Masculina">
+                    <div class="info-produto">
+                        <h3>Cueca Masculina</h3>
+                        <p class="descricao">92% Poliester e 8% Elastano, confortável e durável.</p>
+                        <span class="preco">R$ 15,99</span>
+                        <a href="https://wa.me/5588994900823" target="_blank" class="botao-whatsapp">Comprar no WhatsApp</a>
+                    </div>
+                </div>
+                <div class="cartao-produto">
+                    <img src="./imagens/cueca.masculina-activeman.jpeg" alt="Cueca Masculina">
+                    <div class="info-produto">
+                        <h3>Cueca Masculina</h3>
+                        <p class="descricao">92% Poliester e 8% Elastano, confortável e durável.</p>
+                        <span class="preco">R$ 15,99</span>
+                        <a href="https://wa.me/5588994900823" target="_blank" class="botao-whatsapp">Comprar no WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 5: BOLSAS -->
+        <section id="bolsas" class="secao-categoria">
+            <h2 class="titulo-secao">Bolsas</h2>
+            <div class="grade-produtos">
+                <div class="cartao-produto">
+                    <img src="./imagens/bolsa-ferrantelli.jpeg" alt="Bolsa Feminina">
+                    <div class="info-produto">
+                        <h3>Bolsa Ferrantelli</h3>
+                        <p class="descricao">Acabamento impecável com alça ajustável e divisórias internas.</p>
+                        <span class="preco">R$ 159,99</span>
+                        <a href="https://wa.me/5588994900823" target="_blank" class="botao-whatsapp">Comprar no WhatsApp</a>
+                    </div>
+                </div>
+            
+                <div class="cartao-produto">
+                    <img src="./imagens/bolsa-jenne-janne-marrom-chocolate.jpeg" alt="Bolsa Feminina">
+                    <div class="info-produto">
+                        <h3>Bolsa Jenne Janne Marrom Chocolate</h3>
+                        <p class="descricao">Acabamento impecável com alça ajustável e divisórias internas.</p>
+                        <span class="preco">R$ 279,99</span>
+                        <a href="https://wa.me/5588994900823" target="_blank" class="botao-whatsapp">Comprar no WhatsApp</a>
+                    </div>
+                </div>
+                <div class="cartao-produto">
+                    <img src="./imagens/bolsa-jenne-janne-marfim.jpeg" alt="Bolsa Feminina">
+                    <div class="info-produto">
+                        <h3>Bolsa Jenne Janne Marfim</h3>
+                        <p class="descricao">Acabamento impecável com alça ajustável e divisórias internas.</p>
+                        <span class="preco">R$ 179,99</span>
+                        <a href="https://wa.me/5588994900823" target="_blank" class="botao-whatsapp">Comprar no WhatsApp</a>
+                    </div>
+                </div>
+                <div class="cartao-produto">
+                    <img src="./imagens/bolsa-jenne-janne-caramelo.jpeg" alt="Bolsa Feminina">
+                    <div class="info-produto">
+                        <h3>Bolsa Jenne Janne Caramelo</h3>
+                        <p class="descricao">Acabamento impecável com alça ajustável e divisórias internas.</p>
+                        <span class="preco">R$ 119,99</span>
+                        <a href="https://wa.me/5588994900823" target="_blank" class="botao-whatsapp">Comprar no WhatsApp</a>
+                    </div>
+                </div>
+                <div class="cartao-produto">
+                    <img src="./imagens/bolsa-kit-janine.jpeg" alt="Bolsa Feminina">
+                    <div class="info-produto">
+                        <h3>Bolsa Kit Janine</h3>
+                        <p class="descricao">Acabamento impecável com alça ajustável e divisórias internas.</p>
+                        <span class="preco">R$ 279,99</span>
+                        <a href="https://wa.me/5588994900823" target="_blank" class="botao-whatsapp">Comprar no WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 6: PERFUMES -->
+        <section id="perfumes" class="secao-categoria">
+            <h2 class="titulo-secao">Perfumes</h2>
+            <div class="grade-produtos">
+                <div class="cartao-produto">
+                    <img src="https://placeholder.com" alt="Perfume">
+                    <div class="info-produto">
+                        <h3>Deo Colônia Floral Doce 100ml</h3>
+                        <p class="descricao">Fragrância suave e marcante com ótima fixação na pele.</p>
+                        <span class="preco">R$ 65,00</span>
+                        <a href="https://wa.me/5588994900823" target="_blank" class="botao-whatsapp">Comprar no WhatsApp</a>
+                    </div>
+                </div>
+                <div class="cartao-produto">
+                    <img src="https://placeholder.com" alt="Perfume">
+                    <div class="info-produto">
+                        <h3>Deo Colônia Floral Doce 100ml</h3>
+                        <p class="descricao">Fragrância suave e marcante com ótima fixação na pele.</p>
+                        <span class="preco">R$ 65,00</span>
+                        <a href="https://wa.me/5588994900823" target="_blank" class="botao-whatsapp">Comprar no WhatsApp</a>
+                    </div>
+                </div>
+                <div class="cartao-produto">
+                    <img src="https://placeholder.com" alt="Perfume">
+                    <div class="info-produto">
+                        <h3>Deo Colônia Floral Doce 100ml</h3>
+                        <p class="descricao">Fragrância suave e marcante com ótima fixação na pele.</p>
+                        <span class="preco">R$ 65,00</span>
+                        <a href="https://wa.me/5588994900823" target="_blank" class="botao-whatsapp">Comprar no WhatsApp</a>
+                    </div>
+                </div>
+                <div class="cartao-produto">
+                    <img src="https://placeholder.com" alt="Perfume">
+                    <div class="info-produto">
+                        <h3>Deo Colônia Floral Doce 100ml</h3>
+                        <p class="descricao">Fragrância suave e marcante com ótima fixação na pele.</p>
+                        <span class="preco">R$ 65,00</span>
+                        <a href="https://wa.me/5588994900823" target="_blank" class="botao-whatsapp">Comprar no WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <a href="https://wa.me/5588994900823." target="_blank" class="whatsapp-flutuante">
+        💬 Dúvidas? Chama no Zap!
+    </a>
+
+    <footer class="rodape">
+    <div class="redes-sociais rodape-redes">
+        <a href="https://instagram.com" target="_blank">📸 Siga no Instagram</a>
+        <a href="https://facebook.com" target="_blank">📘 Curta no Facebook</a>
+        <a href="https://wa.me/5588994900823" target="_blank">📱 WhatsApp: (88) 99490-0823</a>
+    </div>
+
+    <div class="formas-pagamento">
+        💳 <strong>Formas de Pagamento:</strong> Pix • Cartão de Crédito e Débito • Dinheiro
+    </div>
+
+    <p>© 2026 Neide Variedades - Todos os direitos reservados.</p>
+
+    <p class="assinatura-dev">
+        Desenvolvido por <a href="https://jbprogramacoes.github.io/jbprogramacao/" target="_blank">JB Programações</a>
+    </p>
+</footer>
+
 
     <script>
-      document.addEventListener('DOMContentLoaded', function() {
-        const loadEl = document.querySelector('#load');
-        // // 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥
-        // // The Firebase SDK is initialized and available here!
-        //
-        // firebase.auth().onAuthStateChanged(user => { });
-        // firebase.database().ref('/path/to/ref').on('value', snapshot => { });
-        // firebase.firestore().doc('/foo/bar').get().then(() => { });
-        // firebase.functions().httpsCallable('yourFunction')().then(() => { });
-        // firebase.messaging().requestPermission().then(() => { });
-        // firebase.storage().ref('/path/to/ref').getDownloadURL().then(() => { });
-        // firebase.analytics(); // call to activate
-        // firebase.analytics().logEvent('tutorial_completed');
-        // firebase.performance(); // call to activate
-        //
-        // // 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥
+        const campoBusca = document.getElementById('campoBusca');
+        const secoes = document.querySelectorAll('.secao-categoria');
+        const mensagemAviso = document.getElementById('mensagemNaoEncontrado');
 
-        try {
-          let app = firebase.app();
-          let features = [
-            'auth', 
-            'database', 
-            'firestore',
-            'functions',
-            'messaging', 
-            'storage', 
-            'analytics', 
-            'remoteConfig',
-            'performance',
-          ].filter(feature => typeof app[feature] === 'function');
-          loadEl.textContent = `Firebase SDK loaded with ${features.join(', ')}`;
-        } catch (e) {
-          console.error(e);
-          loadEl.textContent = 'Error loading the Firebase SDK, check the console.';
-        }
-      });
+        campoBusca.addEventListener('input', function() {
+            const termo = campoBusca.value.toLowerCase();
+            let totalVisiveis = 0;
+
+            secoes.forEach(secao => {
+                const cartoes = secao.querySelectorAll('.cartao-produto');
+                let visiveisNaSecao = 0;
+
+                cartoes.forEach(cartao => {
+                    const titulo = cartao.querySelector('h3').textContent.toLowerCase();
+                    const descricao = cartao.querySelector('.descricao').textContent.toLowerCase();
+
+                    if (titulo.includes(termo) || descricao.includes(termo)) {
+                        cartao.style.display = 'block';
+                        visiveisNaSecao++;
+                        totalVisiveis++;
+                    } else {
+                        cartao.style.display = 'none';
+                    }
+                });
+
+                secao.style.display = visiveisNaSecao > 0 ? 'block' : 'none';
+            });
+
+            mensagemAviso.style.display = totalVisiveis === 0 ? 'block' : 'none';
+        });
     </script>
-  </body>
+
+</body>
 </html>

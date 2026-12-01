@@ -1,0 +1,418 @@
+/* Rolagem suave ao clicar no menu */
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #FAF6F0; /* Bege pastel suave */
+    color: #5C4B51;
+}
+
+/* Cabeçalho com Degradê Rosa e Bege Pastel */
+.cabecalho {
+    background: linear-gradient(135deg, #F7D6E0 0%, #F9E5D8 50%, #F2E2D2 100%);
+    text-align: center;
+    padding: 40px 20px 30px;
+    border-bottom: 2px solid #EBC2CE;
+}
+
+/* Estilo e Enquadramento da Logo */
+.container-logo {
+    margin-bottom: 12px;
+}
+
+.logo-loja {
+    width: 170px;
+    height: 170px;
+    object-fit: contain; /* Mostra a imagem inteira dentro do círculo sem cortar nada */
+    object-position: center; /* Garante que fique bem centralizada */
+    border-radius: 50%; /* Mantém o formato redondo de selo */
+    background-color: #FFFFFF;
+    padding: 16px; /* Aumentado para dar respiro nas pontas da sacola e no texto */
+    border: 3px solid #EBC2CE; /* Borda rosa pastel combinando com o site */
+    box-shadow: 0 4px 12px rgba(92, 75, 81, 0.12);
+    transition: transform 0.3s ease;
+}
+
+.logo-loja:hover {
+    transform: scale(1.04);
+}
+
+.cabecalho h1 {
+    font-size: 2.2rem;
+    color: #4A383E;
+    margin-bottom: 6px;
+}
+
+.cabecalho p {
+    font-size: 1.05rem;
+    color: #6E5860;
+    margin-bottom: 15px;
+}
+
+/* Botões de Redes Sociais */
+.redes-sociais {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.redes-sociais a {
+    text-decoration: none;
+    background-color: rgba(255, 255, 255, 0.75);
+    color: #4A383E;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border: 1px solid #EBC2CE;
+    transition: all 0.2s;
+}
+
+.redes-sociais a:hover {
+    background-color: #FFFFFF;
+    transform: translateY(-2px);
+}
+
+/* Menu de Categorias Fixo no Topo */
+.menu-categorias {
+    background-color: #F2EAE1;
+    border-top: 2px solid #EBC2CE;
+    border-bottom: 2px solid #E6DCD1;
+    padding: 12px 15px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.menu-categorias a {
+    text-decoration: none;
+    color: #5C4B51;
+    background-color: #FFFFFF;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border: 1px solid #EBC2CE;
+    transition: all 0.2s;
+}
+
+.menu-categorias a:hover {
+    background-color: #E89EB5;
+    color: #FFFFFF;
+    border-color: #E89EB5;
+}
+
+/* Barra de Pesquisa */
+.caixa-pesquisa {
+    max-width: 600px;
+    margin: 25px auto 0;
+    padding: 0 20px;
+}
+
+.caixa-pesquisa input {
+    width: 100%;
+    padding: 14px 20px;
+    font-size: 1rem;
+    border: 2px solid #EBC2CE;
+    border-radius: 30px;
+    background-color: #FFFFFF;
+    color: #4A383E;
+    outline: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+    transition: border-color 0.2s;
+}
+
+.caixa-pesquisa input:focus {
+    border-color: #D6829D;
+}
+
+.aviso-busca {
+    display: none;
+    text-align: center;
+    font-size: 1.1rem;
+    color: #7D6B71;
+    margin: 40px 0;
+}
+
+/* Área Principal e Seções */
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.secao-categoria {
+    margin-bottom: 50px;
+    scroll-margin-top: 75px;
+}
+
+.titulo-secao {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 1.5rem;
+    color: #4A383E;
+    border-bottom: 2px dashed #EBC2CE;
+    padding-bottom: 10px;
+}
+
+/* Grade de Produtos */
+.grade-produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 25px;
+    justify-items: center; /* Centraliza os cartões dentro das suas colunas */
+}
+
+/* Cartão do Produto */
+.cartao-produto {
+    position: relative; /* Permite que a etiqueta fique por cima da foto */
+    background-color: #FFFFFF;
+    border: 1px solid #EFE6DD;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+    transition: transform 0.2s;
+    max-width: 350px; /* Mantém o tamanho elegante mesmo com 1 produto na linha */
+    width: 100%;
+    /* Estas 2 linhas deixam todos os cards da mesma altura */
+    display: flex;
+    flex-direction: column;
+}
+
+.cartao-produto:hover {
+    transform: translateY(-5px);
+}
+
+/* Etiquetas de Destaque */
+.etiqueta {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+    z-index: 10;
+}
+
+/* Cor da etiqueta Novidade (Rosa pastel intenso) */
+.etiqueta-novidade {
+    background-color: #E89EB5;
+    color: #FFFFFF;
+}
+
+/* Cor da etiqueta Promoção (Bege dourado / caramelo suave) */
+.etiqueta-promocao {
+    background-color: #D49B7E;
+    color: #FFFFFF;
+}
+
+/* Imagem do Produto Ajustada */
+.cartao-produto img {
+    width: 100%;
+    height: 280px;
+    object-fit: contain; /* Mostra a foto inteira sem cortar */
+    background-color: #FFFFFF;
+    padding: 15px;
+}
+
+.info-produto {
+    padding: 20px;
+    text-align: center;
+
+     /* Estas 3 linhas empurram o botão sempre para o final do card */
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.info-produto h3 {
+    font-size: 1.15rem;
+    margin-bottom: 8px;
+    color: #4A383E;
+}
+
+.descricao {
+    font-size: 0.9rem;
+    color: #7D6B71;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.preco {
+    display: block;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #B86B84;
+    margin-bottom: 15px;
+}
+
+/* Botão Comprar */
+.botao-whatsapp {
+    display: inline-block;
+    width: 100%;
+    padding: 12px;
+    background-color: #E89EB5;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: background-color 0.2s;
+    margin-top: auto; /* Alinha todos os botões na mesma reta */
+}
+
+.botao-whatsapp:hover {
+    background-color: #D6829D;
+}
+
+/* Etiqueta e visual de Produto Esgotado */
+.etiqueta-esgotado {
+    background-color: #8E8286;
+    color: #FFFFFF;
+}
+
+.cartao-produto.esgotado img {
+    opacity: 0.45;
+    filter: grayscale(60%);
+}
+
+.cartao-produto.esgotado .botao-whatsapp {
+    background-color: #C7BFC2;
+    pointer-events: none; /* Bloqueia o clique no botão */
+    cursor: not-allowed;
+}
+
+/* Botão Flutuante no Canto da Tela */
+.whatsapp-flutuante {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25D366;
+    color: #FFFFFF;
+    padding: 12px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.95rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    z-index: 200;
+    transition: transform 0.2s;
+}
+
+.whatsapp-flutuante:hover {
+    transform: scale(1.05);
+}
+
+/* Rodapé */
+.rodape {
+    background-color: #F2EAE1;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+    font-size: 0.9rem;
+    color: #6E5860;
+}
+
+.rodape-redes {
+    margin-bottom: 15px;
+}
+
+/* Formas de Pagamento e Assinatura no Rodapé */
+.formas-pagamento {
+    margin: 15px 0;
+    padding: 12px;
+    background-color: rgba(255, 255, 255, 0.55);
+    border-radius: 10px;
+    display: inline-block;
+    font-size: 0.9rem;
+    color: #5C4B51;
+}
+
+.assinatura-dev {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #E2D6CA;
+    font-size: 0.85rem;
+}
+
+.assinatura-dev a {
+    color: #B86B84;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.assinatura-dev a:hover {
+    color: #4A383E;
+    text-decoration: underline;
+}
+
+/* Ajustes finos para telas de celular */
+@media (max-width: 600px) {
+    .menu-categorias {
+        flex-wrap: nowrap; /* Mantém tudo em 1 linha só */
+        overflow-x: auto; /* Permite deslizar o menu para o lado com o dedo */
+        justify-content: flex-start;
+        padding: 10px 15px;
+    }
+
+    .menu-categorias a {
+        white-space: nowrap; /* Impede que o texto do botão quebre em duas linhas */
+        font-size: 0.85rem;
+        padding: 6px 14px;
+    }
+
+    .cabecalho h1 {
+        font-size: 1.7rem; /* Diminui um pouco o título principal no celular */
+    }
+}
+/* Trava qualquer rolagem lateral indesejada na página */
+/* Garante que nenhum elemento ultrapasse a largura da tela */
+body {
+    overflow-x: hidden;
+    width: 100%;
+}
+
+/* Ajuste para telas pequenas e celulares */
+@media (max-width: 600px) {
+    .menu-categorias {
+        flex-wrap: wrap;        /* Faz os botões descerem para a linha de baixo */
+        overflow-x: visible;    /* Remove a barra de rolagem do menu */
+        justify-content: center;/* Centraliza todos os botões */
+        gap: 6px;
+        padding: 10px 5px;
+        width: 100%;
+    }
+
+    .menu-categorias a {
+        font-size: 0.78rem;
+        padding: 6px 10px;
+    }
+
+    .secao-categoria {
+        scroll-margin-top: 115px;
+    }
+
+    .whatsapp-flutuante {
+        bottom: 15px;
+        right: 15px;
+        padding: 10px 16px;
+        font-size: 0.85rem;
+    }
+}
